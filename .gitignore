@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+# Le CSV (52 Mo) est recréé à partir du zip
+data/*.csv
+data/prepare/
+sauvegarde_avant_zip/
